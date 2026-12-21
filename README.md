@@ -4,4 +4,4 @@
 
 ## forma_pilates_app link: https://www.figma.com/design/omkV2LF6TuLuiowyT7t7FT/forma_pilates_app?t=ykqy1Xoj10wE9WDH-1
 
-##
+## figjam_tabla link: https://www.figma.com/board/uTY1GHyX8go9YdmgQsSFzo/figjam_tabla?node-id=0-1&t=wGpAidrnx7Fp2Ls2-1
